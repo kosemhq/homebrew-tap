@@ -18,4 +18,4 @@ brew upgrade --cask kosemhq/tap/kosem
 
 - CLI & TUI repo: [github.com/kosemhq/kosem](https://github.com/kosemhq/kosem)
 - Docs: [docs.kosem.ai/get-started/use-the-cli](https://docs.kosem.ai/get-started/use-the-cli)
-- Private beta: [kosem.ai/beta](https://kosem.ai/beta)
+- Sign up free: [app.kosem.ai](https://app.kosem.ai/sign-in)
